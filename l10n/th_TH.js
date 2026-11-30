@@ -3,17 +3,17 @@ OC.L10N.register(
     {
     "Close" : "ปิด",
     "Download" : "ดาวน์โหลด",
-    "Fullscreen" : "เต็มจอ",
+    "Fullscreen" : "เต็มหน้าจอ",
     "Loading" : "กำลังโหลด",
-    "Mute" : "เงียบ",
-    "Next" : "ต่อไป",
-    "of" : "ของ",
+    "Mute" : "ปิดเสียง",
+    "Next" : "ถัดไป",
+    "of" : "จาก",
     "Play" : "เล่น",
     "Previous" : "ก่อนหน้า",
-    "Replay" : "เล่นใหม่",
-    "Rotate 90° counterclockwise" : "หมุนทวนเข็ม 90°",
+    "Replay" : "เล่นซ้ำ",
+    "Rotate 90° counterclockwise" : "หมุนทวนเข็มนาฬิกา 90°",
     "Zoom in" : "ซูมเข้า",
     "Zoom out" : "ซูมออก",
-    "Open in Media Viewer" : "เปิดด้วย Media Viewer"
+    "Open in Media Viewer" : "เปิดในตัวแสดงสื่อ (Media Viewer)"
 },
 "nplurals=1; plural=0;");
