@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "@babel/core": "^7.29.21",
-    "@babel/preset-env": "^7.29.17",
+    "@babel/preset-env": "^7.29.20",
     "babel-loader": "^10.1.1",
     "css-loader": "^7.1.5",
     "sass": "^1.109.0",
